@@ -1,0 +1,14 @@
+# Runtime dependencies for the Monte Carlo backend.
+# Install into the virtual environment:  python -m pip install -r requirements.txt -r requirements-dev.txt
+
+# Numerical core
+numpy          # arrays, random number generation (default_rng), linear algebra (cholesky)
+pandas         # time series of prices and returns
+scipy          # statistics: normal distribution, skew/kurtosis, Black-Scholes check
+
+# Market data
+yfinance       # free historical prices from Yahoo Finance (unofficial, fine for learning)
+
+# Web API
+fastapi        # the HTTP API the frontend calls
+uvicorn[standard]  # the server that runs FastAPI

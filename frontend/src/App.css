@@ -1,0 +1,62 @@
+/* App shell layout */
+
+.shell {
+  display: grid;
+  grid-template-columns: 264px 1fr;
+  min-height: 100%;
+}
+
+.sidebar {
+  background: var(--surface-deep);
+  border-right: 1px solid var(--hairline);
+  padding: var(--space-6) var(--space-4);
+}
+
+.wordmark {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: var(--space-6);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding: var(--space-8);
+  max-width: 1440px;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 32px;
+}
+
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+.card {
+  background: var(--surface-card);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-card);
+  padding: var(--space-5);
+}
+
+.chart-slot {
+  min-height: 320px;
+}
+
+/* Placeholder text */
+.placeholder {
+  color: var(--text-muted);
+}

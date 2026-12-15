@@ -1,0 +1,8 @@
+# Tools for developing, testing and exploring. Not needed to run the API.
+
+pytest         # tests
+httpx          # needed by FastAPI's TestClient
+ruff           # linter and formatter
+matplotlib     # quick plots while you explore
+jupyterlab     # notebooks for research before code goes into app/
+ipykernel      # lets Jupyter use this virtual environment

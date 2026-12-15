@@ -1,0 +1,52 @@
+/* Design tokens. Palette and scales adapted from unslop by Damir Sokolovsky (CC BY 4.0). */
+
+:root {
+  /* Surfaces and text */
+  --surface-deep: #0f0f10;   /* sidebar */
+  --surface-page: #141415;   /* page background */
+  --surface-card: #19191b;   /* cards and panels */
+  --surface-raised: #232325; /* inputs, active rows */
+  --hairline: rgb(237 237 237 / 0.08);
+
+  --text-primary: #ededed;
+  --text-secondary: #a1a1a6;
+  --text-muted: #85858b;
+
+  /* Accent */
+  --accent: #5b9cf5;
+  --accent-ink: #0b1220; /* text on the accent */
+
+  /* Gains and losses */
+  --positive: #4cc38a;
+  --negative: #e5484d;
+
+  /* Fan chart bands */
+  --band-50: rgb(91 156 245 / 0.32);  /* 25th to 75th percentile */
+  --band-90: rgb(91 156 245 / 0.14);  /* 5th to 95th percentile */
+
+  /* Type */
+  --font-ui: 'Geist Variable', 'Inter', system-ui, sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, 'Cascadia Mono', monospace;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Radius */
+  --radius-key: 4px;
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --radius-panel: 16px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-enter: 400ms;
+}
